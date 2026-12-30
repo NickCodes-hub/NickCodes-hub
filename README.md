@@ -4,7 +4,7 @@
 
 I'm a Computer Science student passionate about building practical software, intelligent applications and automated systems that solve real-world problems.
 
-- 🧠 **Interests:** Machine Learning and Intelligent Systems.
+- 🧠 **Interests:** Artificial Intelligence and Intelligent Systems.
 - ⚙️ **Exploring:** Python, automation, AI assistants and application development.
 - 💻 **Currently learning:** 
 - 🚀 **Building:** Practical software projects and E.V.O, my personal AI assistant.
